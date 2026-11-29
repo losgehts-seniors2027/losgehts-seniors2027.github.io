@@ -2,8 +2,8 @@
  "version": 1,
  "updated": "2026-11-29",
  "app": {
-  "latest": 4,
-  "name": "0.4",
+  "latest": 6,
+  "name": "0.6",
   "url": "https://losgehts-seniors2027.github.io/LosGehts.apk",
   "notes": ""
  },
@@ -12,7 +12,7 @@
    "id": "Hö",
    "name": "استماع ومحادثات",
    "color": "#1f6fb2",
-   "doc": "د. أحمد الجمل • د. أمجد (المعيد)",
+   "doc": "د. أحمد الجمل • معيد د. أمجد",
    "room": "",
    "day": 4,
    "slot": "",
@@ -46,7 +46,7 @@
     },
     {
      "t": "Heimweh",
-     "m": "PDF • 6 صفحات • 0.2 ميجا • د. أمجد (المعيد)",
+     "m": "PDF • 6 صفحات • 0.2 ميجا • معيد د. أمجد",
      "k": "pdf",
      "url": "files/10-Heimweh.pdf"
     }
