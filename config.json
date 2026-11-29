@@ -2,8 +2,8 @@
  "version": 1,
  "updated": "2026-11-29",
  "app": {
-  "latest": 3,
-  "name": "0.3",
+  "latest": 4,
+  "name": "0.4",
   "url": "https://losgehts-seniors2027.github.io/LosGehts.apk",
   "notes": ""
  },
@@ -11,15 +11,46 @@
   {
    "id": "Hö",
    "name": "استماع ومحادثات",
-   "short": "استماع ومحادثات (4)",
    "color": "#1f6fb2",
-   "doc": "د. أحمد الجمل",
-   "room": "قاعة 7",
-   "day": 3,
-   "slot": "8-12",
-   "dur": "4 ساعات",
+   "doc": "د. أحمد الجمل • د. أمجد (المعيد)",
+   "room": "",
+   "day": 4,
+   "slot": "",
+   "dur": "",
    "lec": 3,
-   "sem": "الفصل الأول"
+   "sem": "الفصل الأول",
+   "files": [
+    {
+     "t": "Thema 2: Krach in der WG",
+     "m": "PDF • 6 صفحات • 5.9 ميجا • د. أحمد الجمل",
+     "k": "pdf",
+     "url": "files/13-Thema-2.pdf"
+    },
+    {
+     "t": "Thema 3: Obdachlose in der Stadt",
+     "m": "PDF • 3 صفحات • 2.9 ميجا • د. أحمد الجمل",
+     "k": "pdf",
+     "url": "files/12-Thema-3.pdf"
+    },
+    {
+     "t": "Thema 4: Sollen die Angestellten von Zuhause arbeiten?",
+     "m": "PDF • صفحتين • 0.9 ميجا • د. أحمد الجمل",
+     "k": "pdf",
+     "url": "files/11-Thema-4.pdf"
+    },
+    {
+     "t": "Fehler sind menschlich",
+     "m": "PDF • 7 صفحات • 2.2 ميجا • د. أحمد الجمل",
+     "k": "pdf",
+     "url": "files/9-Fehler-sind-menschlich.pdf"
+    },
+    {
+     "t": "Heimweh",
+     "m": "PDF • 6 صفحات • 0.2 ميجا • د. أمجد (المعيد)",
+     "k": "pdf",
+     "url": "files/10-Heimweh.pdf"
+    }
+   ]
   },
   {
    "id": "Pr",
