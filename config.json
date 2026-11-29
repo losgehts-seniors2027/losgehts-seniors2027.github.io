@@ -2,8 +2,8 @@
  "version": 1,
  "updated": "2026-11-29",
  "app": {
-  "latest": 2,
-  "name": "0.2",
+  "latest": 3,
+  "name": "0.3",
   "url": "https://losgehts-seniors2027.github.io/LosGehts.apk",
   "notes": ""
  },
@@ -133,5 +133,11 @@
  "stats": {
   "hours": 26,
   "lectures": 12
+ },
+ "message": "",
+ "credit": {
+  "name": "محمود كمال",
+  "line": "صاحب فكرة التطبيق وعامله",
+  "logo": "img/logo.png"
  }
 }
